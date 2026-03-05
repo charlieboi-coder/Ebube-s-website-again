@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Portfolio — Ebubechukwu Akujobi</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/profile-small.jpg" alt="profile" class="brand-img" />
+      <span class="brand-name">Ebubechukwu Akujobi</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html" class="active">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container reveal-up">
+    <h1 class="section-title">All Projects</h1>
+
+    <div class="projects-grid">
+      <!-- duplicate/replace these blocks with your real projects -->
+      <article class="project-card reveal-up" data-project='{"title":"Student Grades Table","desc":"A responsive student grades table built using semantic HTML and clean CSS. Good for teaching accessibility basics.","images":["images/project1.jpg"],"links":{"demo":"#","code":"https://github.com/yourusername/grades"}}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Student Grades Table</h3>
+        <p class="muted">HTML • Accessibility</p>
+        <button class="btn ghost js-open-project">Details</button>
+      </article>
+
+      <article class="project-card reveal-up" data-project='{"title":"Registration Form","desc":"A registration form with live validation and a submission summary popup. Demonstrates form UX.","images":["images/project2.jpg"],"links":{"demo":"#","code":"https://github.com/yourusername/form"}}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Registration Form</h3>
+        <p class="muted">Forms • JavaScript</p>
+        <button class="btn ghost js-open-project">Details</button>
+      </article>
+
+      <article class="project-card reveal-up" data-project='{"title":"Portfolio Website","desc":"This site — responsive, animated, and deployed on GitHub Pages.","images":["images/project3.jpg"],"links":{"demo":"#","code":"https://github.com/yourusername/portfolio"}}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Portfolio Website</h3>
+        <p class="muted">HTML • CSS • JS</p>
+        <button class="btn ghost js-open-project">Details</button>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Ebubechukwu Akujobi</p>
+  </div>
+</footer>
+
+<!-- same project modal -->
+<div id="projectModal" class="modal" aria-hidden="true">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

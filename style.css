@@ -1,0 +1,121 @@
+:root{
+  --bg:#0f1720;
+  --card:#0b1220;
+  --muted:#98a0ad;
+  --accent:#00bcd4;
+  --glass: rgba(255,255,255,0.03);
+  --max:1100px;
+  --radius:12px;
+  --gap:20px;
+  --text:#e6eef6;
+}
+
+/* Reset */
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  font-family:Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: linear-gradient(180deg,#071227 0%, #071A28 60%);
+  color:var(--text);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+/* Container */
+.container{max-width:var(--max);margin:0 auto;padding:24px}
+
+/* Header */
+.site-header{background:transparent}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:var(--text)}
+.brand-img{width:44px;height:44px;border-radius:8px;object-fit:cover;border:2px solid rgba(255,255,255,0.06)}
+.brand-name{font-weight:700}
+.main-nav{display:flex;gap:16px;align-items:center}
+.main-nav a{color:var(--muted);text-decoration:none;padding:8px 10px;border-radius:8px;transition:all .18s}
+.main-nav a:hover, .main-nav a.active{color:var(--text);background:var(--glass)}
+.nav-toggle{display:none;background:none;border:0;color:var(--text)}
+
+/* HERO */
+.hero{display:flex;align-items:center;gap:40px;padding-top:36px;padding-bottom:36px}
+.hero-left{flex:1}
+.hero-title{font-size:38px;margin-bottom:12px;line-height:1.02}
+.accent{color:var(--accent)}
+.hero-sub{color:var(--muted);max-width:60ch;margin-bottom:18px}
+.hero-cta .btn{margin-right:12px}
+.skill-badges{display:flex;gap:10px;margin-top:18px;list-style:none;padding:0}
+.skill-badges li{background:rgba(255,255,255,0.04);padding:6px 10px;border-radius:999px;color:var(--muted);font-size:13px}
+
+/* Profile card */
+.profile-card{background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));padding:20px;border-radius:16px;box-shadow:0 10px 30px rgba(2,6,23,0.6);width:320px;display:flex;align-items:center;gap:14px}
+.profile-photo{width:72px;height:72px;border-radius:12px;object-fit:cover;border:2px solid rgba(255,255,255,0.04)}
+.profile-meta h3{margin-bottom:6px}
+
+/* Projects grid */
+.section-title{font-size:22px;margin:12px 0 18px}
+.projects-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.project-card{background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:12px;box-shadow: 0 8px 22px rgba(2,6,23,0.6);transition:transform .25s,box-shadow .25s;display:flex;flex-direction:column;gap:12px}
+.project-card:hover{transform:translateY(-8px);box-shadow:0 18px 40px rgba(2,6,23,0.75)}
+.project-media{height:120px;border-radius:8px;background:linear-gradient(90deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));overflow:hidden}
+
+/* Buttons */
+.btn{display:inline-block;padding:10px 14px;border-radius:10px;text-decoration:none;font-weight:600;cursor:pointer;border:0}
+.btn.primary{background:linear-gradient(90deg,var(--accent),#18e0c8);color:#012;box-shadow:0 8px 18px rgba(0,188,212,0.12)}
+.btn.outline{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--text)}
+.btn.ghost{background:transparent;color:var(--accent);border:1px solid rgba(0,188,212,0.06)}
+
+/* Contact layout */
+.contact-container{display:flex;gap:40px;align-items:flex-start;flex-wrap:wrap}
+.contact-info{flex:1;min-width:260px}
+.contact-form{flex:1;min-width:320px}
+form{display:flex;flex-direction:column;gap:12px}
+input,textarea{background:rgba(255,255,255,0.02);border:1px solid rgba(255,255,255,0.04);color:var(--text);padding:10px;border-radius:8px}
+.form-actions{display:flex;justify-content:flex-end}
+
+/* Footers */
+.site-footer{padding:20px 0;margin-top:40px;color:var(--muted);text-align:center}
+
+/* Skill bars */
+.skill-bars{display:flex;flex-direction:column;gap:14px}
+.skill .skill-head{display:flex;justify-content:space-between;margin-bottom:6px;color:var(--muted)}
+.bar{background:rgba(255,255,255,0.03);height:12px;border-radius:999px;overflow:hidden}
+.bar-fill{height:100%;width:0;background:linear-gradient(90deg,var(--accent),#6ef0d8);border-radius:inherit;transition:width 900ms cubic-bezier(.2,.9,.2,1)}
+
+/* Modal */
+.modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(rgba(2,6,23,0.6), rgba(2,6,23,0.6));backdrop-filter:blur(4px);z-index:40}
+.modal[aria-hidden="false"]{display:flex}
+.modal-panel{background:linear-gradient(180deg,#071227,#081326);padding:22px;border-radius:12px;max-width:800px;width:94%;color:var(--text);position:relative}
+.modal-close{position:absolute;right:12px;top:12px;background:none;border:0;color:var(--muted);font-size:20px;cursor:pointer}
+
+/* Toast */
+.toast{position:fixed;right:20px;bottom:20px;padding:12px 16px;border-radius:10px;background:var(--accent);color:#011;box-shadow:0 10px 30px rgba(0,0,0,0.4);display:none}
+.toast.show{display:block;animation:toastIn .36s ease}
+
+/* Animations */
+@keyframes float {
+  0%{transform:translateY(0)}
+  50%{transform:translateY(-8px)}
+  100%{transform:translateY(0)}
+}
+.float{animation:float 4s ease-in-out infinite}
+
+@keyframes revealUp { from{opacity:0;transform:translateY(18px)} to{opacity:1;transform:none} }
+.reveal-up{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}
+.reveal-up.visible{opacity:1;transform:none}
+
+/* Responsive */
+@media (max-width:980px){
+  .projects-grid{grid-template-columns:repeat(2,1fr)}
+  .hero{flex-direction:column-reverse;align-items:center}
+  .profile-card{width:86%}
+}
+@media (max-width:640px){
+  .projects-grid{grid-template-columns:1fr}
+  .nav-toggle{display:block}
+  .main-nav{display:none;position:absolute;right:18px;top:72px;background:rgba(0,0,0,0.4);padding:10px;border-radius:10px;flex-direction:column}
+  .main-nav.show{display:flex}
+  .brand-name{display:none}
+  .container{padding:16px}
+  .profile-card{width:100%}
+}
+@keyframes toastIn {from{transform:translateY(12px);opacity:0}to{transform:translateY(0);opacity:1}}

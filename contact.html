@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Contact — Ebubechukwu Akujobi</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/profile-small.jpg" alt="profile" class="brand-img" />
+      <span class="brand-name">Ebubechukwu Akujobi</span>
+    </a>
+
+    <nav class="main-nav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="container contact-container reveal-up">
+    <div class="contact-info">
+      <h1>Contact</h1>
+      <p>Want to collaborate? Drop a message or send an email directly.</p>
+      <p><strong>Email</strong><br /><a href="mailto:ebubechukwuakujobi@gmail.com">ebubechukwuakujobi@gmail.com</a></p>
+      <p><strong>Location</strong><br />Imo State, Nigeria</p>
+    </div>
+
+    <div class="contact-form">
+      <h2>Send a message</h2>
+
+      <form id="contactForm" novalidate>
+        <label for="c_name">Name</label>
+        <input id="c_name" name="name" type="text" required />
+
+        <label for="c_email">Email</label>
+        <input id="c_email" name="email" type="email" required />
+
+        <label for="c_message">Message</label>
+        <textarea id="c_message" name="message" rows="6" required></textarea>
+
+        <div class="form-actions">
+          <button type="submit" class="btn primary">Send Message</button>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Ebubechukwu Akujobi</p>
+  </div>
+</footer>
+
+<!-- toast -->
+<div id="toast" class="toast" aria-hidden="true">Message sent — Thank you!</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

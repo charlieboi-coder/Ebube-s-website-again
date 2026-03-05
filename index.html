@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Ebubechukwu Akujobi — Portfolio</title>
+<link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html">
+      <img src="images/profile-small.jpg" alt="profile" class="brand-img" />
+      <span class="brand-name">Ebubechukwu Akujobi</span>
+    </a>
+
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="portfolio.html">Portfolio</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span class="burger"></span>
+    </button>
+  </div>
+</header>
+
+<main>
+  <section class="hero container reveal-up">
+    <div class="hero-left">
+      <h1 class="hero-title">Hi — I’m <span class="accent">Ebubechukwu</span>.</h1>
+      <p class="hero-sub">
+        I design and build clean, responsive websites and small web apps. I focus on readable code,
+        performance, and strong UX.
+      </p>
+
+      <div class="hero-cta">
+        <a class="btn primary" href="portfolio.html">See projects</a>
+        <a class="btn outline" href="contact.html">Contact me</a>
+      </div>
+
+      <ul class="skill-badges" aria-hidden="true">
+        <li>HTML</li><li>CSS</li><li>JavaScript</li><li>Responsive</li>
+      </ul>
+    </div>
+
+    <div class="hero-right">
+      <div class="profile-card float">
+        <img src="images/profile.jpg" alt="Ebubechukwu" class="profile-photo" />
+        <div class="profile-meta">
+          <h3>Ebubechukwu Akujobi</h3>
+          <p>Web developer • Student • Problem solver</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="projects-preview container">
+    <h2 class="section-title reveal-up">Selected Projects</h2>
+
+    <div class="projects-grid">
+      <article class="project-card reveal-up" data-project='{"title":"Student Grades Table","desc":"A simple student grades table built with semantic HTML and responsive layout.","images":["images/project1.jpg"]}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Student Grades Table</h3>
+        <p class="muted">HTML • Accessibility</p>
+        <button class="btn ghost js-open-project">View</button>
+      </article>
+
+      <article class="project-card reveal-up" data-project='{"title":"Registration Form","desc":"A validated registration form with JS-powered summary and accessible labels.","images":["images/project2.jpg"]}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Registration Form</h3>
+        <p class="muted">HTML • Forms</p>
+        <button class="btn ghost js-open-project">View</button>
+      </article>
+
+      <article class="project-card reveal-up" data-project='{"title":"Portfolio Website","desc":"This portfolio — responsive, animated, and deployable via GitHub Pages.","images":["images/project3.jpg"]}'>
+        <div class="project-media" aria-hidden="true"></div>
+        <h3>Portfolio Website</h3>
+        <p class="muted">HTML • CSS • JS</p>
+        <button class="btn ghost js-open-project">View</button>
+      </article>
+    </div>
+
+    <div class="center">
+      <a class="btn primary" href="portfolio.html">View all projects</a>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <p>© 2026 Ebubechukwu Akujobi — <a href="mailto:ebubechukwuakujobi@gmail.com">ebubechukwuakujobi@gmail.com</a></p>
+  </div>
+</footer>
+
+<!-- Project modal -->
+<div id="projectModal" class="modal" aria-hidden="true">
+  <div class="modal-panel">
+    <button class="modal-close" id="modalClose" aria-label="Close">✕</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
